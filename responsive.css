@@ -1,0 +1,13 @@
+@media (max-width:480px){
+.regular .regular-grid{
+   flex-wrap:wrap;
+    gap: 30px;
+}
+.delivery-content .delivery-center img{
+    width: 332px;
+    position: absolute;
+    top: -82%;
+    left: 32%;
+}
+ 
+}
